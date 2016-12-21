@@ -1,4 +1,4 @@
-# iWalk Smart Shoe 
+# ItsLIT Smart Shoe 
 
 ### Keep track of your steps and look GOOD while doing it
 
