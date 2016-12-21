@@ -30,6 +30,7 @@ Our solution is unique because we're using LEDs as visual cues to notify the use
 ### 9. What are the risks associated with the development of this solution? (Ethical, delivery etc.)
 
 May become an eye sore.
+May cause seizures if user is epileptic.
 
 ### 10. What similar solutions exist on the market? (at least 5 solutions)
 
