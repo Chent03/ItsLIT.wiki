@@ -33,11 +33,11 @@ May become an eye sore.
 
 ### 10. What similar solutions exist on the market? (at least 5 solutions)
 
-HoverKicks
-DigitSole
-getlitshoes
-Electric styles
-CIOR
+* HoverKicks
+* DigitSole
+* getlitshoes
+* Electric styles
+* CIOR
 
 ### 11. What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
 
